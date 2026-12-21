@@ -5,9 +5,9 @@ import os
 import unittest
 from zoneinfo import ZoneInfo
 
-from keychron_pm.clock import DEMO_NOW
-from keychron_pm.dates import resolve_phrase
-from keychron_pm.service import Service
+from project_relay.clock import DEMO_NOW
+from project_relay.dates import resolve_phrase
+from project_relay.service import Service
 
 os.environ.setdefault('PM_ENCRYPT_KEY', 'sample-encrypt-key')
 os.environ.setdefault('PM_VERIFY_TOKEN', 'sample-verify-token')

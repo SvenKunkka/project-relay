@@ -1,4 +1,4 @@
-"""Keychron PM application service.
+"""Project Relay application service.
 
 Feishu is the intended daily door. This process is the admin desk.
 Outbound delivery stays off unless a separate simulated grant is turned on,
@@ -905,7 +905,7 @@ class Service:
             sender = ((event.get('sender') or {}).get('sender_id') or {}).get('open_id', '')
             mentions = message.get('mentions') or []
             mentioned = any(
-                (item.get('id') or {}).get('open_id') == BOT_OPEN_ID or item.get('name') == 'Keychron PM'
+                (item.get('id') or {}).get('open_id') == BOT_OPEN_ID or item.get('name') == 'Project Relay'
                 for item in mentions
             )
             if chat_type == 'group' and not mentioned:

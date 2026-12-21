@@ -1,5 +1,5 @@
 [project]
-name = "keychron-pm"
+name = "project-relay"
 version = "0.1.0"
 description = "Local project desk for previews and an on-disk archive. No live chat connection."
 readme = "README.md"

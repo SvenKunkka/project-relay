@@ -1,4 +1,4 @@
-"""Keychron PM vertical-flow tests. All data is synthetic."""
+"""Project Relay vertical-flow tests. All data is synthetic."""
 
 from datetime import timedelta
 import hashlib
@@ -12,11 +12,11 @@ import unittest
 import urllib.error
 import urllib.request
 
-from keychron_pm.clock import DEMO_NOW
-from keychron_pm.dates import resolve_phrase
-from keychron_pm.http import serve
-from keychron_pm.seed import INJECTION
-from keychron_pm.service import Service
+from project_relay.clock import DEMO_NOW
+from project_relay.dates import resolve_phrase
+from project_relay.http import serve
+from project_relay.seed import INJECTION
+from project_relay.service import Service
 
 os.environ.setdefault('PM_ENCRYPT_KEY', 'sample-encrypt-key')
 os.environ.setdefault('PM_VERIFY_TOKEN', 'sample-verify-token')
@@ -400,7 +400,7 @@ class SyncAndEvents(unittest.TestCase):
             'event': {'sender': {'sender_id': {'open_id': 'ou_sample_jia'}}, 'message': {
                 'message_id': 'om_evt_1', 'chat_id': 'oc_sample_cedar87', 'chat_type': 'group',
                 'content': json.dumps({'text': '@_user_1 Cedar 87 进度'}, ensure_ascii=False),
-                'mentions': [{'key': '@_user_1', 'id': {'open_id': 'ou_sample_bot'}, 'name': 'Keychron PM'}],
+                'mentions': [{'key': '@_user_1', 'id': {'open_id': 'ou_sample_bot'}, 'name': 'Project Relay'}],
             }},
         }, ensure_ascii=False)
         stamp = str(int(DEMO_NOW.timestamp()))
@@ -471,7 +471,7 @@ def event_headers(raw, nonce):
     }
 
 
-BOT_MENTION = [{'key': '@_user_1', 'id': {'open_id': 'ou_sample_bot'}, 'name': 'Keychron PM'}]
+BOT_MENTION = [{'key': '@_user_1', 'id': {'open_id': 'ou_sample_bot'}, 'name': 'Project Relay'}]
 
 
 def post_event(service, nonce, event_id, message_id, chat_id, chat_type, sender, text, mentions=None):
@@ -654,7 +654,7 @@ class HttpFlow(unittest.TestCase):
         self.assertEqual(copied['status'], 'copy')
         status, missing = self.request('/api/projects/g6', token=auth)
         self.assertEqual(status, 404)
-        self.assertIn(b'Keychron PM', urllib.request.urlopen('http://127.0.0.1:%s/' % self.port).read())
+        self.assertIn(b'Project Relay', urllib.request.urlopen('http://127.0.0.1:%s/' % self.port).read())
         foreign = self.request('/api/summary', token=auth, headers={'Origin': 'https://example.test'})
         self.assertEqual(foreign[0], 403)
 

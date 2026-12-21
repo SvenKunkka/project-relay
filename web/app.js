@@ -125,7 +125,7 @@ const STATUS = {
       personas = (await api('GET', '/api/personas')).personas;
     } catch (error) {
       gate.replaceChildren(h('div', { class: 'gate-card' },
-        h('h1', { text: 'Keychron PM' }),
+        h('h1', { text: 'Project Relay' }),
         h('p', { class: 'alert', role: 'alert', text: error.message })));
       return;
     }
@@ -138,7 +138,7 @@ const STATUS = {
     });
     gate.replaceChildren(h('div', { class: 'gate-card' },
       h('p', { class: 'kicker', text: '本地预览' }),
-      h('h1', { text: 'Keychron PM' }),
+      h('h1', { text: 'Project Relay' }),
       h('p', { class: 'lede', text: '选择一个合成身份。这个网站只做本机预览和本地档案，不连接飞书，也不外发。' }),
       list));
     const first = list.querySelector('button');

@@ -12,11 +12,11 @@ import unittest
 import urllib.error
 import urllib.request
 
-from keychron_pm.adapters import BOT_OPEN_ID
-from keychron_pm.clock import DEMO_NOW
-from keychron_pm.errors import PmError
-from keychron_pm.http import serve
-from keychron_pm.service import Service
+from project_relay.adapters import BOT_OPEN_ID
+from project_relay.clock import DEMO_NOW
+from project_relay.errors import PmError
+from project_relay.http import serve
+from project_relay.service import Service
 
 os.environ.setdefault('PM_ENCRYPT_KEY', 'sample-encrypt-key')
 os.environ.setdefault('PM_VERIFY_TOKEN', 'sample-verify-token')
@@ -38,7 +38,7 @@ def post(service, nonce, text, sender='ou_sample_wu', chat='oc_sample_grove', ki
         'chat_type': kind,
         'chat_id': chat,
         'message_id': message_id or 'm-' + nonce,
-        'mentions': [{'id': {'open_id': BOT_OPEN_ID}, 'name': 'Keychron PM'}] if mention else [],
+        'mentions': [{'id': {'open_id': BOT_OPEN_ID}, 'name': 'Project Relay'}] if mention else [],
     }
     if parent:
         message['parent_id'] = parent

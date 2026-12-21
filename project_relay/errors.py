@@ -1,4 +1,4 @@
-"""Typed errors for the Keychron PM service."""
+"""Typed errors for the Project Relay service."""
 
 
 class PmError(Exception):

@@ -1,4 +1,4 @@
-# Keychron PM
+# Project Relay
 
 Local project desk. It shows a synthetic sample, previews follow-ups, and writes an on-disk archive. It does not connect to a live chat or spreadsheet service.
 
@@ -8,11 +8,11 @@ License: LicenseRef-MITNC-1.0. See `LICENSE`. Copyright (c) 2026 SvenKunkka.
 
 ## Clock / 时钟
 
-The command `python -m keychron_pm` schedules with the current time in Asia/Shanghai.
+The command `python -m project_relay` schedules with the current time in Asia/Shanghai.
 
 Tests and the default `Service()` inject 2026-12-21 09:00 Asia/Shanghai. Injected results do not follow the wall clock.
 
-命令行 `python -m keychron_pm` 用 Asia/Shanghai 的当前时间调度。
+命令行 `python -m project_relay` 用 Asia/Shanghai 的当前时间调度。
 
 测试和默认的 `Service()` 注入 2026-12-21 09:00（Asia/Shanghai）。注入之后，结果不随墙上时间变化。
 
@@ -53,7 +53,7 @@ Run these commands from this directory:
 在本目录执行：
 
 ```sh
-PYTHONPATH=. python3 -m keychron_pm --port 8765
+PYTHONPATH=. python3 -m project_relay --port 8765
 ```
 
 If that port is already in use, pass another port. Open `http://127.0.0.1:8765/`. The database file is `data/pm.sqlite3`, created on first start. Delete that file and start again to restore the synthetic sample. Stop the process with Ctrl+C.
@@ -88,6 +88,6 @@ No third-party package, font, image, or SDK is included. Python itself stays und
 
 ## Publication / 发布
 
-Intended repository name: SvenKunkka/keychron-pm. This directory is a local candidate. It does not publish, push, or enable outbound delivery.
+Repository [SvenKunkka/project-relay](https://github.com/SvenKunkka/project-relay). Run the renamed module with `python3 -m project_relay` from the same working directory to reuse `data/pm.sqlite3`. Outbound delivery stays off.
 
-预定仓库名是 SvenKunkka/keychron-pm。本目录只是本地候选，不发布、不推送、也不打开发送。
+仓库为 [SvenKunkka/project-relay](https://github.com/SvenKunkka/project-relay)。在原工作目录执行 `python3 -m project_relay` 可继续使用原有的 `data/pm.sqlite3`。外发保持关闭。
