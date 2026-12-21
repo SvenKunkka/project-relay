@@ -1,0 +1,9 @@
+[project]
+name = "keychron-pm"
+version = "0.1.0"
+description = "Local project desk for previews and an on-disk archive. No live chat connection."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LicenseRef-MITNC-1.0"
+authors = [{ name = "SvenKunkka" }]
+dependencies = []

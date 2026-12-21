@@ -1,0 +1,21 @@
+{
+  "note": "Fictional sheet for the local sample. Not a company plan.",
+  "projects": [
+    {
+      "project_name": "Cedar 87",
+      "owner": "@示例甲",
+      "engineer": "示例丁",
+      "factory": "示例甲厂",
+      "version": "EVT-2",
+      "plain_summary": "Sample returned. One measurement is still open."
+    },
+    {
+      "project_name": "",
+      "owner": "",
+      "engineer": "",
+      "factory": "",
+      "version": "",
+      "plain_summary": ""
+    }
+  ]
+}

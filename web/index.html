@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keychron PM</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到内容</a>
+<section id="gate" class="gate">
+  <div class="gate-card">
+    <p class="kicker">本地预览</p>
+    <h1>Keychron PM</h1>
+    <p>本机管理后台。只处理本地档案、预览和确认。不连接飞书，不外发。</p>
+  </div>
+</section>
+<div id="shell" class="app" hidden>
+  <aside class="side">
+    <div class="brand">
+      <p class="kicker">本地预览</p>
+      <p class="brand-name">Keychron PM</p>
+    </div>
+    <nav id="nav" class="nav" aria-label="后台分区"></nav>
+  </aside>
+  <div class="workspace">
+    <header class="top">
+      <div id="who" class="who"></div>
+      <div id="controls" class="controls"></div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+</div>
+<div id="live" class="live" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>
