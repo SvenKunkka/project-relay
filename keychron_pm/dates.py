@@ -22,10 +22,10 @@ def resolve_phrase(phrase, today):
         return today + timedelta(days=2)
     if matched.group(2):
         target = WEEKDAY[matched.group(3)]
-        delta = (target - today.weekday()) % 7
+        monday = today - timedelta(days=today.weekday())
         if matched.group(2) == '下':
-            delta = delta + 7 if delta else 7
-        return today + timedelta(days=delta)
+            monday += timedelta(days=7)
+        return monday + timedelta(days=target)
     if matched.group(4):
         return datetime(int(matched.group(4)), int(matched.group(5)), int(matched.group(6))).date()
     month, day = int(matched.group(7)), int(matched.group(8))
